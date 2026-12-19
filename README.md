@@ -14,14 +14,7 @@ mascota.py: define la clase Mascota con los atributos nombre, especie y edad, y 
 main.py: crea dos objetos de la clase Mascota y ejecuta sus métodos para mostrar la información y el sonido de cada uno.
 
 Se evidencian los conceptos de clase, objeto, atributos, métodos y abstracción (la clase modela solo lo esencial de una mascota y oculta el detalle de cómo se decide su sonido).
-Estructura del proyecto
-.
-├── programacion_tradicional/
-│   └── tradicional.py
-├── programacion_poo/
-│   ├── main.py
-│   └── mascota.py
-└── README.md
+
 Reflexión: diferencias entre Programación Tradicional y POO
 
 Al desarrollar ambos programas noté que, para un problema tan pequeño, los dos enfoques funcionan y producen el mismo resultado. La diferencia está en cómo se organiza el código.
